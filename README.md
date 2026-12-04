@@ -2,7 +2,7 @@
 
 A [Haystack](https://haystack.deepset.ai) component that fetches YouTube video transcripts as `Document`s, powered by the [GetYouTubeTranscript](https://getyoutubetranscript.com) API. Use it in RAG pipelines, or wrap it as a tool for Haystack agents.
 
-The API fetches transcripts on its own servers, so it works from cloud servers without proxies, and without `RequestBlocked` / `IpBlocked` errors.
+It works from cloud servers too, where direct requests to YouTube often fail with `RequestBlocked` / `IpBlocked` errors.
 
 ## Install
 
@@ -10,7 +10,7 @@ The API fetches transcripts on its own servers, so it works from cloud servers w
 pip install getyoutubetranscript-haystack
 ```
 
-Get an API key at [getyoutubetranscript.com/developers](https://getyoutubetranscript.com/developers) (free tier included):
+Get an API key at [getyoutubetranscript.com/developers](https://getyoutubetranscript.com/developers):
 
 ```bash
 export GETYOUTUBETRANSCRIPT_API_KEY=sk_live_...
