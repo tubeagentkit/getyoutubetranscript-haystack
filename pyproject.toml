@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "getyoutubetranscript-haystack"
-version = "0.1.0"
+version = "0.1.1"
 description = "YouTube transcript fetcher for Haystack pipelines and agents: get YouTube video transcripts (optionally with timestamps) as Documents, via the GetYouTubeTranscript API."
 readme = "README.md"
 requires-python = ">=3.10"
