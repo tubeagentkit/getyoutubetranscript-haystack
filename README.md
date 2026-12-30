@@ -4,6 +4,8 @@ A [Haystack](https://haystack.deepset.ai) component that fetches YouTube video t
 
 It works from cloud servers too, where direct requests to YouTube often fail with `RequestBlocked` / `IpBlocked` errors.
 
+Setup guide with examples: [YouTube transcripts in Haystack](https://getyoutubetranscript.com/integrations/haystack). Package: [PyPI](https://pypi.org/project/getyoutubetranscript-haystack/).
+
 ## Install
 
 ```bash
